@@ -1,6 +1,6 @@
 # DA5401 A4: GMM-Based Synthetic Sampling for Imbalanced Data
 
-[cite_start]This repository contains the Jupyter Notebook submission for the assignment "DA5401 A4: GMM-Based Synthetic Sampling for Imbalanced Data"[cite: 1].
+This repository contains the Jupyter Notebook submission for the assignment "DA5401 A4: GMM-Based Synthetic Sampling for Imbalanced Data".
 
 ## Assignment Objective
 
@@ -10,7 +10,7 @@ The effectiveness of this probabilistic data augmentation technique is then eval
 
 ## The Problem: Class Imbalance in Fraud Detection
 
-[cite_start]The dataset used, `creditcard.csv`[cite: 12, 17], demonstrates severe class imbalance:
+The dataset used, `creditcard.csv`, demonstrates severe class imbalance:
 
 * **Legitimate Transactions (Class 0):** 284,315
 * **Fraudulent Transactions (Class 1):** 492
